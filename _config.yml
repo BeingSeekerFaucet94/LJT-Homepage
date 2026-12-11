@@ -26,6 +26,10 @@ author:
 twitter:
   username: "junteng88716710"
 
+collections:
+  publications:
+    output: false
+
 include:
   - .htaccess
   - _pages
